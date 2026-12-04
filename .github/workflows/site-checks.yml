@@ -18,6 +18,10 @@ jobs:
         run: bundle exec jekyll build --safe --trace
         env:
           JEKYLL_ENV: production
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bilingual-site-preview
+          path: _site/
       - name: Check bilingual routes and links
         run: python3 scripts/check_bilingual.py
       - name: Check optional Spanish excerpt fallback
