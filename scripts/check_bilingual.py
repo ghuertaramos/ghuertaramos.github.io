@@ -112,10 +112,19 @@ for source in Path('_publications').iterdir():
     match = re.search(r'^excerpt_es:\s*"(.*)"$', front, re.M)
     if not match or not match.group(1):
         match = re.search(r'^excerpt:\s*"(.*)"$', front, re.M)
-    if match:
+    if match and permalink in spanish_routes:
         expected = unescape(re.sub('<[^>]+>', '', match.group(1)))
         rendered = unescape(re.sub('<[^>]+>', '', read_route(spanish_routes[permalink])))
         assert expected in rendered, f'Excerpt/fallback failed: {source}'
+
+# A new publication never requires a duplicate Spanish record or detail page.
+fixture = Path('_publications/bilingual-fallback-fixture.md')
+if fixture.exists():
+    for route in ('/publications/', '/es/publications/'):
+        assert 'English-only fallback fixture.' in read_route(route)
+        assert 'Bilingual fallback fixture' in read_route(route)
+    fixture_page = Page(read_route('/publication/bilingual-fallback-fixture/'))
+    assert urlsplit(fixture_page.switch['es']).path == args.baseurl + '/es/publications/'
 
 # Check root-relative links and assets on all generated pages, including old URLs.
 for path in root.rglob('*.html'):

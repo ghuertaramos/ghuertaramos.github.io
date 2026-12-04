@@ -1,6 +1,8 @@
 # English and Spanish content
 
-English URLs are unchanged. Spanish equivalents use `/es/` plus the original route.
+English URLs are unchanged. Spanish equivalents use `/es/` plus the original route. Spanish publication views
+normalize unusual extensionless or `.md` routes to directory URLs; English URLs
+retain their exact spelling.
 The masthead EN/ES switch links to the corresponding page. If a future item has no
 Spanish page, ES links to its Spanish collection archive (or the Spanish homepage).
 Both languages use the same CSS, images, PDFs, publication records and citations.
@@ -12,7 +14,7 @@ venue, citation, DOI and asset paths in their original form. Include `date`, `ye
 and a unique `permalink`. The existing archive displays the last five years;
 `selected` controls ordering, not visibility. The CV lists the complete collection.
 
-Spanish summaries are optional. Add `excerpt_es: "Resumen en español"` to that same
+Spanish summaries are optional. Add `excerpt_es: "Resumen en espaÃ±ol"` to that same
 record; when absent or empty, the Spanish archive uses the English `excerpt`.
 No second publication upload is required. Optional `content_es` is supported by
 Spanish publication detail views. Existing Spanish detail pages are small pointers,
@@ -21,7 +23,7 @@ not duplicate records. For a new detail view, add `_pages/es/publication-SLUG.md
 ```yaml
 ---
 layout: publication-es
-title: Publicación
+title: PublicaciÃ³n
 permalink: /es/publication/YOUR-EXISTING-SLUG/
 lang: es
 translation_of: /publication/YOUR-EXISTING-SLUG/
@@ -30,7 +32,7 @@ author_profile: true
 ```
 
 The exact original permalink (including its trailing slash or extension) must match
-`translation_of`. Never add a second record to `_publications/` for a translation.
+`translation_of`; the Spanish permalink should end with `/`. Never add a second record to `_publications/` for a translation.
 
 ## Pages, projects and posts
 
@@ -49,7 +51,8 @@ English examples; the privacy page is a faithful translation of existing wording
 
 Run `bundle install`, `bundle exec jekyll build --safe`, then
 `python3 scripts/check_bilingual.py`. The PR workflow also removes one Spanish
-summary to exercise fallback and rebuilds under `/preview` to check base paths.
+summary and adds an English-only publication without a Spanish detail page to
+exercise fallback, then rebuilds under `/preview` to check base paths.
 The link checker fails for missing new Spanish routes, language switches or shared
 assets. It reports pre-existing broken English links separately so legacy examples
 do not obscure regressions.

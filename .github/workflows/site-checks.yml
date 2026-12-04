@@ -27,6 +27,7 @@ jobs:
       - name: Check optional Spanish excerpt fallback
         run: |
           ruby -e 'p = Dir["_publications/2024*.md"].first; File.write(p, File.read(p).gsub(/^excerpt_es:.*\n/, ""))'
+          ruby -rdate -ryaml -e 'd = Date.today; File.write("_publications/bilingual-fallback-fixture.md", {"title" => "Bilingual fallback fixture", "permalink" => "/publication/bilingual-fallback-fixture/", "date" => d.to_s, "year" => d.year, "excerpt" => "English-only fallback fixture."}.to_yaml + "---\n")'
           bundle exec jekyll build --safe --quiet
           python3 scripts/check_bilingual.py
       - name: Check base-path compatibility
