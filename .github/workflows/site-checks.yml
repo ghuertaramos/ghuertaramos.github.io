@@ -26,7 +26,7 @@ jobs:
         run: python3 scripts/check_bilingual.py
       - name: Check optional Spanish excerpt fallback
         run: |
-          ruby -e 'p = Dir["_publications/*.md"].first; File.write(p, File.read(p).gsub(/^excerpt_es:.*\n/, ""))'
+          ruby -e 'p = Dir["_publications/2024*.md"].first; File.write(p, File.read(p).gsub(/^excerpt_es:.*\n/, ""))'
           bundle exec jekyll build --safe --quiet
           python3 scripts/check_bilingual.py
       - name: Check base-path compatibility

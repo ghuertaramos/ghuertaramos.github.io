@@ -49,6 +49,9 @@ def target(url):
     if args.baseurl and path.startswith(args.baseurl + '/'):
         path = path[len(args.baseurl):]
     result = root / path.lstrip('/')
+    # GitHub Pages resolves extensionless requests to existing .html files.
+    if not result.exists() and result.with_suffix('.html').is_file():
+        result = result.with_suffix('.html')
     if result.is_dir():
         result /= 'index.html'
     return result
@@ -61,11 +64,13 @@ def read_route(route):
 
 
 count = 0
+spanish_routes = {}
 for source in sorted(Path('_pages/es').glob('*.md')):
     raw = source.read_text(encoding='utf-8')
     front = raw.split('---', 2)[1]
     fields = dict(re.findall(r'^(permalink|translation_of):\s*[\"\']?([^\n\"\']+)', front, re.M))
     route, original = fields['permalink'], fields['translation_of']
+    spanish_routes[original] = route
     text = read_route(route)
     english = read_route(original)
     page, en_page = Page(text), Page(english)
@@ -109,7 +114,7 @@ for source in Path('_publications').iterdir():
         match = re.search(r'^excerpt:\s*"(.*)"$', front, re.M)
     if match:
         expected = unescape(re.sub('<[^>]+>', '', match.group(1)))
-        rendered = unescape(re.sub('<[^>]+>', '', read_route('/es' + permalink)))
+        rendered = unescape(re.sub('<[^>]+>', '', read_route(spanish_routes[permalink])))
         assert expected in rendered, f'Excerpt/fallback failed: {source}'
 
 # Check root-relative links and assets on all generated pages, including old URLs.
