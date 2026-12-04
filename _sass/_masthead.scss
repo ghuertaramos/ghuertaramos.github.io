@@ -51,3 +51,10 @@
     font-weight: 700;
   }
 }
+
+/* Keep the language switch visible when the existing menu collapses. */
+.masthead__menu { display: flex; align-items: center; gap: 1em; }
+.masthead__menu .greedy-nav { flex: 1; min-width: 0; }
+.language-switch { flex: 0 0 auto; white-space: nowrap; font-size: .8em; }
+.language-switch a { display: inline-block; padding: .6em .15em; }
+.language-switch [aria-current="page"] { font-weight: bold; text-decoration: underline; }

@@ -1,0 +1,16 @@
+{% include locale.html %}
+{% include base_path %}
+
+<div class="project-grid">
+  {% assign projects = site.projects | sort: "weight" %}
+  {% for project in projects %}
+    {% include localized-record.html record=project %}
+    <a class="project-card" href="{{ record_url | relative_url }}">
+      {% if project.logo %}
+        <img src="{{ project.logo | relative_url }}" alt="{{ record_title }} logo" class="project-logo">
+      {% endif %}
+      <h2>{{ record_title }}</h2>
+      <p>{{ record_excerpt }}</p>
+    </a>
+  {% endfor %}
+</div>

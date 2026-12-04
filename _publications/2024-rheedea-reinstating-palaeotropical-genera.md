@@ -11,6 +11,7 @@ citation: >-
 doi: 10.22244/rheedea.2024.34.05.15
 paperurl: https://rheedea.in/journal/TxE7Xwji
 link: https://rheedea.in/journal/TxE7Xwji
+excerpt_es: "Restablecemos <em>Argyreia</em>, <em>Stictocardia</em>, <em>Turbina</em> y <em>Astripomoea</em> mediante evidencia morfológica y genómica, y aclaramos sus relaciones dentro de Ipomoeeae."
 excerpt: "In this paper we reinstate <em>Argyreia</em>, <em>Stictocardia</em>, <em>Turbina</em>, and <em>Astripomoea</em> using morphological and genomic evidence, clarifying relationships within Ipomoeeae."
 tags: [Convolvulaceae, taxonomy]
 selected: false

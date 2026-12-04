@@ -12,6 +12,7 @@ doi: 10.22244/rheedea.2024.34.05.02
 paperurl: https://rheedea.in/journal/FIWpXZ4w
 link: https://rheedea.in/journal/FIWpXZ4w
 corresponding: true
+excerpt_es: "Un recorrido por la diversidad, morfología, ecología, sistemática, distribución y usos de Convolvulaceae."
 excerpt: "Concise tour of Convolvulaceae diversity, morphology, ecology, systematics, distributions, and uses."
 tags: [Convolvulaceae, review]
 selected: false

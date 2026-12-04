@@ -1,11 +1,22 @@
 main:
-  - title: "Publications"
-    url: /publications/
-  - title: "Projects"
-    url: /projects/
-  - title: "Posts"
-    url: /posts/
-  - title: "CV"
-    url: /cv/
-  - title: "Tags"
-    url: /tags/
+- title: Publications
+  url: /publications/
+- title: Projects
+  url: /projects/
+- title: Posts
+  url: /posts/
+- title: CV
+  url: /cv/
+- title: Tags
+  url: /tags/
+es:
+- title: Publicaciones
+  url: /es/publications/
+- title: Proyectos
+  url: /es/projects/
+- title: Entradas
+  url: /es/posts/
+- title: CV
+  url: /es/cv/
+- title: Etiquetas
+  url: /es/tags/

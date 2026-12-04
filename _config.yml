@@ -13,7 +13,7 @@ name                     : &name "Guillermo Huerta Ramos"
 description              : &description "Evolutionary Biologist at ENES-Morelia, UNAM"
 url                      : https://ghuertaramos.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "ghuertaramos.github.io"
+repository               : "ghuertaramos/ghuertaramos.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -50,7 +50,7 @@ atom_feed:
   path                   : # blank (default) uses feed.xml
 
 # SEO Related
-google_site_verification :
+google_site_verification : kMOs3UHAGb6a-drP3fG7HwtsRs6HmwS5g7duOaHBrPc
 bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :
@@ -139,6 +139,9 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - docs
+  - scripts
+  - tests
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
@@ -283,7 +286,6 @@ timezone: America/Mexico_City # http://en.wikipedia.org/wiki/List_of_tz_database
 # Plugins
 plugins:
   - jekyll-seo-tag
-google_site_verification: kMOs3UHAGb6a-drP3fG7HwtsRs6HmwS5g7duOaHBrPc
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist

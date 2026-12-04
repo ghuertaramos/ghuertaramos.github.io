@@ -14,6 +14,7 @@ citation: >-
 doi: 10.1111/gcb.70081
 paperurl: https://doi.org/10.1111/gcb.70081
 link: https://doi.org/10.1111/gcb.70081
+excerpt_es: "Sintetizamos la evidencia global que vincula los factores climáticos con cambios en la fenología, las recompensas florales y las interacciones entre plantas y polinizadores. También destacamos vacíos de conocimiento en sistemas tropicales y grupos de plantas."
 excerpt: "In this review we synthesize global evidence linking climate drivers to shifts in phenology, floral rewards, and plant–pollinator interactions. Addionally we highlight major gaps in tropical systems and planta taxa."
 tags: [climate change, pollination, review]
 selected: false

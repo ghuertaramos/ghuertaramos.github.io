@@ -1,0 +1,10 @@
+{%- assign record = include.record -%}
+{%- assign record_url = record.url -%}
+{%- assign record_title = record.title -%}
+{%- assign record_excerpt = record.excerpt -%}
+{%- if language == 'es' -%}
+  {%- assign translated_record = site.pages | where: 'translation_of', record.url | first -%}
+  {%- if translated_record -%}{%- assign record_url = translated_record.url -%}{%- endif -%}
+  {%- unless record.collection == 'publications' -%}{%- assign record_title = translated_record.title | default: record.title -%}{%- endunless -%}
+  {%- assign record_excerpt = record.excerpt_es | default: translated_record.excerpt | default: record.excerpt -%}
+{%- endif -%}

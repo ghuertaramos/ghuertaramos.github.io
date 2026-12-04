@@ -1,0 +1,36 @@
+name: Bilingual site checks
+on:
+  pull_request:
+  push:
+    branches: [feature/bilingual-en-es]
+permissions:
+  contents: read
+jobs:
+  build-and-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+          bundler-cache: true
+      - name: Build with GitHub Pages safe mode
+        run: bundle exec jekyll build --safe --trace
+        env:
+          JEKYLL_ENV: production
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bilingual-site-preview
+          path: _site/
+      - name: Check bilingual routes and links
+        run: python3 scripts/check_bilingual.py
+      - name: Check optional Spanish excerpt fallback
+        run: |
+          ruby -e 'p = Dir["_publications/2024*.md"].first; File.write(p, File.read(p).gsub(/^excerpt_es:.*\n/, ""))'
+          ruby -rdate -ryaml -e 'd = Date.today; File.write("_publications/bilingual-fallback-fixture.md", {"title" => "Bilingual fallback fixture", "permalink" => "/publication/bilingual-fallback-fixture/", "date" => d.to_s, "year" => d.year, "excerpt" => "English-only fallback fixture."}.to_yaml + "---\n")'
+          bundle exec jekyll build --safe --quiet
+          python3 scripts/check_bilingual.py
+      - name: Check base-path compatibility
+        run: |
+          bundle exec jekyll build --safe --baseurl /preview --quiet
+          python3 scripts/check_bilingual.py --baseurl /preview

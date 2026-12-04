@@ -1,0 +1,8 @@
+{%- assign english_url = page.translation_of | default: page.url -%}
+{%- assign spanish_page = site.pages | where: 'translation_of', english_url | first -%}
+{%- assign spanish_url = spanish_page.url | default: '/es/' -%}
+{%- unless spanish_page -%}
+  {%- if page.collection == 'publications' -%}{%- assign spanish_url = '/es/publications/' -%}
+  {%- elsif page.collection == 'posts' -%}{%- assign spanish_url = '/es/posts/' -%}
+  {%- elsif page.collection == 'projects' -%}{%- assign spanish_url = '/es/projects/' -%}{%- endif -%}
+{%- endunless -%}
