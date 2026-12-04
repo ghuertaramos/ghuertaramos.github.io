@@ -50,3 +50,10 @@
 
 
 
+
+/* A slightly more compact CV in either language; retain readable mobile text. */
+.archive--cv {
+  font-size: 0.9em;
+  font-size: unquote("max(16px, 0.9em)");
+  overflow-wrap: anywhere;
+}

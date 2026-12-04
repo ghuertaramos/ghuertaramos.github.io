@@ -1,5 +1,6 @@
 ---
 layout: archive
+cv_page: true
 title: "CV"
 permalink: /cv/
 author_profile: true
