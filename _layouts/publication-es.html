@@ -1,0 +1,13 @@
+---
+layout: archive
+---
+{% include locale.html %}
+{% assign publication = site.publications | where: 'url', page.translation_of | first %}
+<article class="page__content">
+<h2>{{ publication.title }}</h2>
+<p>{{ ui.published_in }} <i>{{ publication.venue }}</i>, {{ publication.date | date: '%Y' }}</p>
+{{ publication.excerpt_es | default: publication.excerpt | markdownify }}
+{% if publication.citation %}<p>{{ ui.citation }} {{ publication.citation }}</p>{% endif %}
+{% if publication.paperurl %}<p><a href="{{ publication.paperurl }}">{{ ui.ext_link_label | default: 'Texto completo' }}</a></p>{% endif %}
+{% if publication.content_es %}{{ publication.content_es | markdownify }}{% elsif publication.content != '' %}<div lang="en">{{ publication.content | markdownify }}</div>{% endif %}
+</article>

@@ -1,4 +1,7 @@
+{% include locale.html %}
+{% assign date_format = "%B %d, %Y" %}{% if language == "es" %}{% assign date_format = "%d/%m/%Y" %}{% endif %}
 {% include base_path %}
+{% include localized-record.html record=post %}
 
 {% if post.header.teaser %}
   {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
@@ -7,9 +10,9 @@
 {% endif %}
 
 {%- comment -%} Clean title (strip markdownify's auto <p>) {%- endcomment -%}
-{%- assign title = post.title -%}
+{%- assign title = record_title -%}
 {%- if post.id -%}
-  {%- assign title = post.title | markdownify | replace: '<p>', '' | replace: '</p>', '' -%}
+  {%- assign title = record_title | markdownify | replace: '<p>', '' | replace: '</p>', '' -%}
 {%- endif -%}
 
 <div class="{{ include.type | default: 'list' }}__item">
@@ -36,19 +39,19 @@
         {% elsif post.link %}
           <a href="{{ post.link }}" class="pub-link" target="_blank" rel="noopener">{{ title }}</a>
         {% else %}
-          <a href="{{ base_path }}{{ post.url }}" class="pub-link" rel="permalink">{{ title }}</a>
+          <a href="{{ base_path }}{{ record_url }}" class="pub-link" rel="permalink">{{ title }}</a>
         {% endif %}
         {% if post.corresponding %}
-          <span class="pub-flag" title="Corresponding author" aria-label="Corresponding author">✉️</span>
+          <span class="pub-flag" title="{{ ui.corresponding }}" aria-label="{{ ui.corresponding }}">✉️</span>
         {% endif %}
       {% else %}
         {% if post.link %}
           <a href="{{ post.link }}">{{ title }}</a>
-          <a href="{{ base_path }}{{ post.url }}" rel="permalink">
-            <i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span>
+          <a href="{{ base_path }}{{ record_url }}" rel="permalink">
+            <i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">{{ ui.permalink }}</span>
           </a>
         {% else %}
-          <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
+          <a href="{{ base_path }}{{ record_url }}" rel="permalink">{{ title }}</a>
         {% endif %}
       {% endif %}
     </h2>
@@ -60,32 +63,32 @@
     {% if post.collection == 'teaching' %}
       <p>{{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
     {% elsif post.collection == 'publications' %}
-      <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
+      <p>{{ ui.published_in }} <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}</p>
     {% elsif post.date %}
       <p class="page__date">
-        <strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong>
-        <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time>
+        <strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[locale].date_label | default: "Published:" }}</strong>
+        <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: date_format }}</time>
       </p>
     {% endif %}
 
     {%- comment -%} Excerpt only; never print body content here {%- endcomment -%}
-    {% if post.excerpt and site.read_more != 'enabled' %}
-      <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>
-    {% elsif post.excerpt and site.read_more == 'enabled' %}
-      <p class="archive__item-excerpt" itemprop="description">
-        {{ post.excerpt | markdownify | replace: '<p>', '' | replace: '</p>', '' }}
-        <strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong>
-      </p>
+    {% if record_excerpt and site.read_more != 'enabled' %}
+      <div class="archive__item-excerpt" itemprop="description">{{ record_excerpt | markdownify }}</div>
+    {% elsif record_excerpt and site.read_more == 'enabled' %}
+      <div class="archive__item-excerpt" itemprop="description">
+        {{ record_excerpt | markdownify | replace: '<p>', '' | replace: '</p>', '' }}
+        <strong><a href="{{ base_path }}{{ record_url }}" rel="permalink"> {{ ui.read_more }}</a></strong>
+      </div>
     {% endif %}
 
     {%- comment -%} Hide "Recommended citation" on publications {%- endcomment -%}
     {% unless include.hide_citation or post.collection == 'publications' %}
       {% if post.citation and post.paperurl %}
-        <p>Recommended citation: {{ post.citation }} <a href="{{ post.paperurl }}"><u>{{ post.paperurl }}</u></a></p>
+        <p>{{ ui.citation }} {{ post.citation }} <a href="{{ post.paperurl }}"><u>{{ post.paperurl }}</u></a></p>
       {% elsif post.citation %}
-        <p>Recommended citation: {{ post.citation }}</p>
+        <p>{{ ui.citation }} {{ post.citation }}</p>
       {% elsif post.paperurl %}
-        <p>Download <a href="{{ post.paperurl }}"><u>here</u></a></p>
+        <p>{{ ui.download }} <a href="{{ post.paperurl }}"><u>{{ ui.here }}</u></a></p>
       {% endif %}
     {% endunless %}
 

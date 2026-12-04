@@ -100,8 +100,7 @@ I study how breeding systems and lifespan shape macroevolutionary patterns in mo
 </div>
 -->
 
-## Seeking postdoctoral opportunities (2026)
-I’m exploring postdoc positions and collaborations for 2026.  
+## Contact
 Feel free to reach me at <a href="mailto:ghuertaramos@gmail.com">ghuertaramos@gmail.com</a>.
 
 <!--

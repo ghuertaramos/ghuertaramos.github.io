@@ -19,3 +19,9 @@
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">
 
 <meta http-equiv="cleartype" content="on">
+{% include translation-links.html %}
+{% if spanish_page %}
+<link rel="alternate" hreflang="en" href="{{ english_url | absolute_url }}">
+<link rel="alternate" hreflang="es" href="{{ spanish_url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ english_url | absolute_url }}">
+{% endif %}

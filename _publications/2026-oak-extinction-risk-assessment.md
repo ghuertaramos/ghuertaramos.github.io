@@ -7,6 +7,7 @@ year: 2026
 venue: "International Oaks"
 authors: "Arenas Navarro, M.; Reyes Gálvez, J.; Piña Torres, J.; López Segoviano, G.; <b>Huerta-Ramos, G.</b>; Torres Miranda, C. A."
 paperurl: "https://www.internationaloaksociety.org/content/extinction-risk-assessment-conservation-five-endemic-mexican-oak-species"
+excerpt_es: "Una evaluación del riesgo de extinción de cinco especies de encinos endémicos de México descritas recientemente, que integra observaciones de campo, amenazas del cambio climático, protección legal y prioridades de conservación."
 excerpt: "An extinction-risk assessment of five recently described endemic Mexican oak species, integrating field observations, climate-change threats, legal protection, and conservation priorities."
 link: "https://www.internationaloaksociety.org/content/extinction-risk-assessment-conservation-five-endemic-mexican-oak-species"
 citation: >-

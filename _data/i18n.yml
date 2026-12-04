@@ -1,0 +1,50 @@
+en:
+  home: Home
+  menu: Menu
+  language: Language
+  published_in: Published in
+  citation: 'Recommended citation:'
+  read_more: Read more
+  corresponding: Corresponding author
+  download: Download
+  here: here
+  sitemap: Sitemap
+  fork: a fork of
+  follow: Follow
+  bio: Evolutionary Biologist at ENES-Morelia, UNAM
+  location: Michoacan, Mexico
+  no_publications: No publications in the last 5 years.
+  fallback: This content is available in English.
+  pages: Pages
+  posts: Posts
+  publications: Publications
+  projects: Projects
+  teaching: Teaching
+  talks: Talks
+  portfolio: Portfolio
+  permalink: Permalink
+es:
+  home: Inicio
+  menu: Menú
+  language: Idioma
+  published_in: Publicado en
+  citation: 'Cita recomendada:'
+  read_more: Leer más
+  corresponding: Autor de correspondencia
+  download: Descargar
+  here: aquí
+  sitemap: Mapa del sitio
+  fork: una adaptación de
+  follow: Seguir
+  bio: Biólogo evolutivo en ENES-Morelia, UNAM
+  location: Michoacán, México
+  no_publications: No hay publicaciones en los últimos 5 años.
+  fallback: Este contenido está disponible en inglés.
+  pages: Páginas
+  posts: Entradas
+  publications: Publicaciones
+  projects: Proyectos
+  teaching: Docencia
+  talks: Charlas
+  portfolio: Portafolio
+  permalink: Enlace permanente

@@ -14,6 +14,7 @@ citation: >-
 doi: 10.1371/journal.pone.0324881
 paperurl: https://doi.org/10.1371/journal.pone.0324881
 link: https://doi.org/10.1371/journal.pone.0324881
+excerpt_es: "Mostramos cómo la estacionalidad de la floración a lo largo de gradientes altitudinales estructura la diversidad de colibríes."
 excerpt: "Shows how flowering seasonality along elevation gradients structures hummingbird diversity."
 tags: [hummingbirds, seasonality, functional diversity, Mexico]
 selected: false

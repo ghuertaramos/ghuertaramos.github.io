@@ -11,7 +11,7 @@ A list of all the posts and pages found on the site. For you robots out there is
 
 <h2>Pages</h2>
 {% for post in site.pages %}
-  {% include archive-single.html %}
+  {% unless post.lang == 'es' %}{% include archive-single.html %}{% endunless %}
 {% endfor %}
 
 <h2>Posts</h2>
