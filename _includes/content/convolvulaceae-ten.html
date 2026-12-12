@@ -1,0 +1,118 @@
+{% include locale.html %}
+{% assign ten = site.data.convolvulaceae_ten %}
+<div class="ten-project" lang="{{ language }}">
+  <style>
+    .ten-project { --ten-lavender:#bd9ae8; --ten-deep:#966bc2; --ten-line:rgba(173,132,221,.35); --ten-panel:rgba(165,126,210,.065); }
+    .ten-project * { box-sizing:border-box }
+    .ten-project .ten-eyebrow { color:inherit; font-size:.72em; font-weight:700; letter-spacing:.1em; text-transform:uppercase; opacity:.85; margin:0 0 .55rem; }
+    .ten-project .ten-hero { display:flex; align-items:center; gap:1.2rem; padding:1.25rem; margin:0 0 1.4rem; border:1px solid var(--ten-line); border-left:4px solid var(--ten-deep); border-radius:12px; background:var(--ten-panel); }
+    .ten-project .ten-hero img { width:88px; height:88px; flex-shrink:0; border:0; }
+    .ten-project .ten-hero h2 { margin:0 0 .5rem; border:0; padding:0; font-size:1.3em; }
+    .ten-project .ten-hero p:last-child { margin:0; line-height:1.55; }
+    .ten-project .ten-resources { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; margin:0 0 1.7rem; }
+    .ten-project .ten-resource { display:block; border:1px solid var(--ten-line); border-radius:9px; padding:.9rem 1rem; color:inherit; text-decoration:none; background:var(--ten-panel); }
+    .ten-project .ten-resource:hover,.ten-project .ten-resource:focus-visible { border-color:var(--ten-deep); text-decoration:none; background:rgba(165,126,210,.14); }
+    .ten-project .ten-resource strong { display:block; font-size:.98em; margin-bottom:.25rem; }
+    .ten-project .ten-resource span { display:block; font-size:.85em; opacity:.85; line-height:1.45; }
+    .ten-project .ten-board { border:1px solid var(--ten-line); border-radius:12px; padding:1.2rem; background:var(--ten-panel); }
+    .ten-project .ten-board h2 { margin:0 0 .45rem; border:0; padding:0; }
+    .ten-project .ten-board p { font-size:.88em; line-height:1.5; }
+    .ten-project .ten-controls { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; margin:1rem 0; }
+    .ten-project .ten-controls[hidden],.ten-project .ten-period[hidden] { display:none !important; }
+    .ten-project .ten-controls label { font-size:.82em; font-weight:700; }
+    .ten-project .ten-controls select { width:auto; max-width:100%; min-width:12rem; margin:0; padding:.5rem .7rem; border:1px solid var(--ten-line); border-radius:7px; color:inherit; background:transparent; font:inherit; font-size:.88em; color-scheme:dark light; }
+    .ten-project .ten-controls option { color:CanvasText; background:Canvas; }
+    .ten-project .ten-period h3 { font-size:1em; margin:.8rem 0 .1rem; }
+    .ten-project .ten-range { opacity:.78; font-size:.78em!important; margin:0 0 .8rem; }
+    .ten-project .ten-rankings { list-style:none; padding:0; margin:0 0 1rem; }
+    .ten-project .ten-rankings li { margin:0 0 .8rem; padding:0; }
+    .ten-project .ten-row { display:grid; grid-template-columns:2rem 1fr auto; align-items:center; gap:.6rem; margin:0 0 .35rem; }
+    .ten-project .ten-number { background:rgba(173,132,221,.20); border:1px solid var(--ten-line); border-radius:50%; width:1.8rem; height:1.8rem; display:grid; place-items:center; font-size:.8em; font-weight:700; }
+    .ten-project .ten-name { font-size:.88em; font-weight:600; overflow-wrap:anywhere; }
+    .ten-project .ten-count { font-weight:700; font-variant-numeric:tabular-nums; }
+    .ten-project .ten-track { height:7px; margin-left:2.6rem; background:rgba(173,132,221,.15); border-radius:8px; overflow:hidden; }
+    .ten-project .ten-fill { display:block; height:100%; background:linear-gradient(90deg,#8d5db8,#c5a4ef); border-radius:8px; }
+    .ten-project .ten-rankings li:first-child .ten-fill { background:linear-gradient(90deg,#975cc8,#dbb9f4); }
+    .ten-project .ten-method { margin:.9rem 0 0; border-top:1px solid var(--ten-line); padding-top:.8rem; font-size:.75em!important; opacity:.83; }
+    .ten-project .ten-method summary { cursor:pointer; font-weight:600; margin-bottom:.45rem; }
+    .ten-project .ten-method p { margin:.45rem 0; font-size:1em; }
+    .ten-project .ten-thanks { margin:.9rem 0 0; font-size:.83em!important; opacity:.9; }
+    @media (max-width:620px){.ten-project .ten-resources{grid-template-columns:1fr}.ten-project .ten-hero{gap:.7rem;padding:.9rem}.ten-project .ten-hero img{width:65px;height:65px}.ten-project .ten-board{padding:.85rem}}
+  </style>
+  <section class="ten-hero">
+    <img src="{{ '/images/convolvulaceae-ten.svg' | relative_url }}" alt="" />
+    <div>
+      <p class="ten-eyebrow">World Flora Online · Taxonomic Expert Network</p>
+      {% if language == 'es' %}
+      <h2>Una clasificación global, construida en colaboración</h2>
+      <p>La red reúne especialistas de Convolvulaceae para revisar nombres, resolver sinonimias y mantener una clasificación taxonómica actualizada de la familia en World Flora Online (WFO). Su trabajo contribuye a una referencia abierta y accesible para la comunidad científica.</p>
+      {% else %}
+      <h2>A global classification, built together</h2>
+      <p>The network brings together Convolvulaceae specialists to review names, resolve synonymy and maintain an up-to-date taxonomic classification of the morning glory family in World Flora Online (WFO). Our work supports an open, accessible reference for the scientific community.</p>
+      {% endif %}
+    </div>
+  </section>
+  <h2>{% if language == 'es' %}Recursos y publicaciones{% else %}Resources and publications{% endif %}</h2>
+  <div class="ten-resources">
+    <a class="ten-resource" href="https://about.worldfloraonline.org/tens/convolvulaceae"><strong>{% if language == 'es' %}Página oficial de la TEN{% else %}Official TEN page{% endif %} ↗</strong><span>{% if language == 'es' %}Conoce la red, sus objetivos y contactos.{% else %}Meet the network, its aims and contacts.{% endif %}</span></a>
+    <a class="ten-resource" href="https://sites.google.com/view/theconvolvulaceaenetwork"><strong>The Convolvulaceae Network ↗</strong><span>{% if language == 'es' %}La comunidad internacional de investigación sobre la familia.{% else %}The wider international research community for the family.{% endif %}</span></a>
+    <a class="ten-resource" href="https://doi.org/10.1002/tax.70095"><strong>From zero to TEN ↗</strong><span>Simões et al. (2026) · <em>Taxon</em>. {% if language == 'es' %}Cómo construimos la comunidad de especialistas.{% else %}Building a community of Convolvulaceae taxonomic experts.{% endif %}</span></a>
+    <a class="ten-resource" href="https://zenodo.org/records/20782718"><strong>WFO Plant List · Zenodo ↗</strong><span>{% if language == 'es' %}Datos abiertos y cita de la edición de junio de 2026.{% else %}Open data and citation for the June 2026 release.{% endif %}</span></a>
+    <a class="ten-resource" href="https://about.worldfloraonline.org/plant-list/"><strong>WFO Plant List ↗</strong><span>{% if language == 'es' %}Explora la clasificación y sus ediciones semestrales.{% else %}Explore the classification and its six-monthly releases.{% endif %}</span></a>
+    <a class="ten-resource" href="https://www.worldfloraonline.org/"><strong>World Flora Online ↗</strong><span>{% if language == 'es' %}Consulta los nombres y la información taxonómica de las plantas.{% else %}Explore plant names and taxonomic information worldwide.{% endif %}</span></a>
+  </div>
+  <section class="ten-board" aria-labelledby="ten-board-heading">
+    <p class="ten-eyebrow">{% if language == 'es' %}Reconocimiento a la comunidad{% else %}Celebrating our contributors{% endif %}</p>
+    <h2 id="ten-board-heading">{% if language == 'es' %}Nuestros campeones de WFO{% else %}Our WFO champions{% endif %}</h2>
+    <p>{% if language == 'es' %}Hasta cinco colaboradores destacados por periodo, según el número de nombres atribuidos a su última edición registrada. Cada contribución cuenta, independientemente de su tamaño.{% else %}Up to five leading contributors per period, based on the number of names attributed to their latest recorded edit. Every contribution matters, no matter how small.{% endif %}</p>
+    <div class="ten-controls" hidden>
+      <label for="ten-period">{% if language == 'es' %}Periodo{% else %}Period{% endif %}</label>
+      <select id="ten-period" aria-controls="ten-results">
+        {% for period in ten.periods %}<option value="{{ period.id }}">{% if language == 'es' %}{{ period.es }}{% else %}{{ period.en }}{% endif %}</option>{% endfor %}
+      </select>
+    </div>
+    <div id="ten-results" aria-live="polite">
+      {% for period in ten.periods %}
+      <div class="ten-period" data-ten-period="{{ period.id }}">
+        <h3>{% if language == 'es' %}{{ period.es }}{% else %}{{ period.en }}{% endif %}</h3>
+        <p class="ten-range">{% if language == 'es' %}{{ period.range_es }}{% else %}{{ period.range_en }}{% endif %} · {% if language == 'es' %}Nombres{% else %}Names{% endif %}</p>
+        <ol class="ten-rankings">
+          {% assign max_count = period.leaders.first.count %}
+          {% for leader in period.leaders %}
+          {% assign width = leader.count | times: 100.0 | divided_by: max_count %}
+          <li>
+            <div class="ten-row"><span class="ten-number">{{ leader.rank }}</span><span class="ten-name">{{ leader.name | escape }}</span><span class="ten-count">{{ leader.count }}</span></div>
+            <div class="ten-track" aria-hidden="true"><span class="ten-fill" style="width:{{ width }}%"></span></div>
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="ten-thanks">{% if language == 'es' %}Gracias a toda la comunidad por sus aportaciones: revisión de literatura, discusión, identificación de problemas y edición de la clasificación.{% else %}Thank you to the entire community for reviewing literature, discussing taxonomic questions, flagging problems and editing the classification.{% endif %}</p>
+    <details class="ten-method">
+      <summary>{% if language == 'es' %}Fuente y metodología{% else %}Source and methodology{% endif %}</summary>
+      {% if language == 'es' %}
+      <p>Datos de Rhakhis, consultados el 10 de diciembre de 2026: 9,074 nombres únicos del archivo de la familia. Se cuenta cada nombre una sola vez, asociado a su último editor y fecha de modificación registrados. Se excluyen cuentas administrativas y automatizadas.</p>
+      <p>Los periodos de las ediciones son aproximaciones basadas en las fechas de publicación del WFO (21 de junio y 21 de diciembre), no recuentos históricos de todas las ediciones ni listas de autoría. Las contribuciones anteriores pueden quedar sobrescritas. La edición de diciembre de 2026 aún está en curso. El reconocimiento no mide el impacto taxonómico ni determina autoría.</p>
+      {% else %}
+      <p>Rhakhis snapshot, 10 December 2026: 9,074 unique names from the family archive. Each name is counted once, attributed to its latest recorded editor and modification date. Administrative and automated accounts are excluded.</p>
+      <p>Release windows are approximations based on WFO publication dates (21 June and 21 December), not historical edit logs or authorship lists. Earlier contributions may have been overwritten. The December 2026 release is still in progress. Rankings do not measure taxonomic impact or determine authorship.</p>
+      {% endif %}
+    </details>
+  </section>
+  <script>
+    (function () {
+      var root = document.querySelector('.ten-project');
+      if (!root) return;
+      var select = root.querySelector('#ten-period');
+      var panels = root.querySelectorAll('[data-ten-period]');
+      function render() {
+        panels.forEach(function (panel) { panel.hidden = panel.getAttribute('data-ten-period') !== select.value; });
+      }
+      select.addEventListener('change', render);
+      root.querySelector('.ten-controls').hidden = false;
+      render();
+    }());
+  </script>
+</div>
