@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Stylised morning glory flower">
+  <circle cx="50" cy="50" r="47" fill="#382546" stroke="#b48cdb" stroke-width="2"/>
+  <g transform="translate(50 50)">
+    <path d="M0-37 C13-43 25-30 23-18 C40-20 48-4 35 8 C43 24 28 37 14 29 C3 44-15 40-19 25 C-36 28-47 12-34-2 C-46-19-29-36-14-28 C-10-34-5-37 0-37Z" fill="#cba8eb" stroke="#e5caf8" stroke-width="1.5"/>
+    <g stroke="#765094" stroke-width="2" stroke-linecap="round" fill="none"><path d="M0 0 Q-4-17 0-36"/><path d="M0 0 Q17-8 34-10"/><path d="M0 0 Q15 15 20 32"/><path d="M0 0 Q-12 14-23 25"/><path d="M0 0 Q-17-3-33-17"/></g>
+    <circle r="10" fill="#f4dfb9"/><circle r="4" fill="#8552a7"/>
+  </g>
+</svg>

@@ -1,0 +1,194 @@
+{
+  "snapshot": "2026-12-10",
+  "periods": [
+    {
+      "id": "all",
+      "en": "All time",
+      "es": "Todo el periodo",
+      "range_en": "April 2025 – 10 December 2026",
+      "range_es": "Abril de 2025 – 10 de diciembre de 2026",
+      "leaders": [
+        {
+          "name": "F.S. Petrongari",
+          "count": 199,
+          "rank": 1
+        },
+        {
+          "name": "Lauren Eserman",
+          "count": 175,
+          "rank": 2
+        },
+        {
+          "name": "Guillermo Huerta-Ramos",
+          "count": 114,
+          "rank": 3
+        },
+        {
+          "name": "Ana Rita Simões",
+          "count": 99,
+          "rank": 4
+        },
+        {
+          "name": "Richard E Miller",
+          "count": 71,
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "2026",
+      "en": "2026 · year to date",
+      "es": "2026 · hasta la fecha",
+      "range_en": "1 January – 10 December 2026",
+      "range_es": "1 de enero – 10 de diciembre de 2026",
+      "leaders": [
+        {
+          "name": "Guillermo Huerta-Ramos",
+          "count": 72,
+          "rank": 1
+        },
+        {
+          "name": "Lauren Eserman",
+          "count": 34,
+          "rank": 2
+        },
+        {
+          "name": "Sebastian Gebauer",
+          "count": 12,
+          "rank": 3
+        },
+        {
+          "name": "Ana Rita Simões",
+          "count": 6,
+          "rank": 4
+        },
+        {
+          "name": "Pablo Munoz-Rodriguez",
+          "count": 6,
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "dec26",
+      "en": "December 2026 · in progress",
+      "es": "Diciembre de 2026 · en curso",
+      "range_en": "21 June – 10 December 2026",
+      "range_es": "21 de junio – 10 de diciembre de 2026",
+      "leaders": [
+        {
+          "name": "Guillermo Huerta-Ramos",
+          "count": 4,
+          "rank": 1
+        },
+        {
+          "name": "Lauren Eserman",
+          "count": 1,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "id": "jun26",
+      "en": "June 2026",
+      "es": "Junio de 2026",
+      "range_en": "21 December 2025 – 20 June 2026",
+      "range_es": "21 de diciembre de 2025 – 20 de junio de 2026",
+      "leaders": [
+        {
+          "name": "Guillermo Huerta-Ramos",
+          "count": 68,
+          "rank": 1
+        },
+        {
+          "name": "Lauren Eserman",
+          "count": 33,
+          "rank": 2
+        },
+        {
+          "name": "Sebastian Gebauer",
+          "count": 12,
+          "rank": 3
+        },
+        {
+          "name": "Ana Rita Simões",
+          "count": 6,
+          "rank": 4
+        },
+        {
+          "name": "Pablo Munoz-Rodriguez",
+          "count": 6,
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "id": "dec25",
+      "en": "December 2025",
+      "es": "Diciembre de 2025",
+      "range_en": "21 June – 20 December 2025",
+      "range_es": "21 de junio – 20 de diciembre de 2025",
+      "leaders": [
+        {
+          "name": "Pantamith Rattanakrajang",
+          "count": 17,
+          "rank": 1
+        },
+        {
+          "name": "F.S. Petrongari",
+          "count": 7,
+          "rank": 2
+        },
+        {
+          "name": "Rosângela Simão-Bianchini",
+          "count": 7,
+          "rank": 2
+        },
+        {
+          "name": "Lauren Eserman",
+          "count": 6,
+          "rank": 4
+        },
+        {
+          "name": "Richard E Miller",
+          "count": 2,
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "id": "jun25",
+      "en": "June 2025",
+      "es": "Junio de 2025",
+      "range_en": "April – 20 June 2025",
+      "range_es": "Abril – 20 de junio de 2025",
+      "leaders": [
+        {
+          "name": "F.S. Petrongari",
+          "count": 192,
+          "rank": 1
+        },
+        {
+          "name": "Lauren Eserman",
+          "count": 135,
+          "rank": 2
+        },
+        {
+          "name": "Ana Rita Simões",
+          "count": 92,
+          "rank": 3
+        },
+        {
+          "name": "Richard E Miller",
+          "count": 68,
+          "rank": 4
+        },
+        {
+          "name": "Pantamith Rattanakrajang",
+          "count": 51,
+          "rank": 5
+        }
+      ]
+    }
+  ]
+}
