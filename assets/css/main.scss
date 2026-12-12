@@ -57,3 +57,28 @@
   font-size: unquote("max(16px, 0.9em)");
   overflow-wrap: anywhere;
 }
+
+/* Project cards: whole-card links, rendered excerpts, and non-logo labels. */
+.project-grid > a.project-card { text-decoration: none !important; color: $text-color; }
+.project-grid > a.project-card:hover, .project-grid > a.project-card:focus-visible { text-decoration: none !important; }
+.project-grid .project-card h2, .project-grid .project-card p { text-decoration: none; }
+.project-grid .project-badge { display: inline-block; margin-bottom: 1rem; padding: .45rem .7rem; border: 1px solid rgba(173,132,221,.5); border-radius: 7px; background: rgba(173,132,221,.10); font-size: .72em; font-weight: 700; letter-spacing: .08em; }
+
+/* ipomoea.mx: branded, accessible cards that match the TEN resource layout. */
+.ipomoea-project { --ip-line: rgba(173,132,221,.35); --ip-panel: rgba(165,126,210,.065); }
+.ipomoea-project .ipomoea-intro { display: flex; align-items: center; gap: 1.1rem; padding: 1.1rem; margin: 0 0 1.4rem; border: 1px solid var(--ip-line); border-left: 4px solid #966bc2; border-radius: 12px; background: var(--ip-panel); }
+.ipomoea-project .ipomoea-intro > img { width: 88px; height: 88px; object-fit: contain; flex-shrink: 0; }
+.ipomoea-project .ipomoea-intro p { margin: 0; line-height: 1.55; }
+.ipomoea-project .ipomoea-intro .ipomoea-kicker { font-size: .72em; letter-spacing: .08em; font-weight: 700; text-transform: uppercase; opacity: .85; margin-bottom: .5rem; }
+.ipomoea-project .ipomoea-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: .75rem; margin: .8rem 0 1.7rem; }
+.ipomoea-project a.ipomoea-link { display: flex; gap: .8rem; align-items: flex-start; padding: .9rem; border: 1px solid var(--ip-line); border-radius: 10px; background: var(--ip-panel); color: inherit; text-decoration: none !important; transition: border-color .2s ease, background .2s ease; }
+.ipomoea-project a.ipomoea-link:hover, .ipomoea-project a.ipomoea-link:focus-visible { border-color: #966bc2; background: rgba(165,126,210,.14); text-decoration: none !important; }
+.ipomoea-project .ipomoea-link > img, .ipomoea-project .ipomoea-social { width: 64px; height: 64px; object-fit: contain; border-radius: 8px; flex-shrink: 0; }
+.ipomoea-project .ipomoea-social { display: grid; place-items: center; border: 1px solid var(--ip-line); background: rgba(173,132,221,.12); font-size: 30px; }
+.ipomoea-project .ipomoea-link strong { display: block; font-size: .98em; line-height: 1.35; margin-bottom: .3rem; }
+.ipomoea-project .ipomoea-link p { margin: 0; font-size: .84em; line-height: 1.5; opacity: .9; }
+@media(max-width: 620px) {
+  .ipomoea-project .ipomoea-intro { gap: .65rem; padding: .8rem; }
+  .ipomoea-project .ipomoea-intro > img { width: 62px; height: 62px; }
+  .ipomoea-project .ipomoea-links { grid-template-columns: 1fr; }
+}
