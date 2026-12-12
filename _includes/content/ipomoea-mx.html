@@ -1,0 +1,42 @@
+{% include locale.html %}
+<div class="ipomoea-project">
+  <section class="ipomoea-intro">
+    <img src="{{ '/images/IPOMOEA.MX.png' | relative_url }}" alt="" />
+    <div>
+      <p class="ipomoea-kicker">{% if language == 'es' %}Comunicación de la ciencia · Biodiversidad{% else %}Science communication · Biodiversity{% endif %}</p>
+      {% if language == 'es' %}
+      <p><strong>ipomoea.mx</strong> es un proyecto de comunicación de la ciencia centrado en la diversidad de <em>Ipomoea</em> y otras convolvuláceas en México. Reúne historias, imágenes, observaciones de campo y registros de biodiversidad para compartir su ecología, taxonomía y relevancia cultural.</p>
+      {% else %}
+      <p><strong>ipomoea.mx</strong> is a science communication project focused on the diversity of <em>Ipomoea</em> and related Convolvulaceae in Mexico. It brings together stories, images, field observations and curated biodiversity records to share their ecology, taxonomy and cultural relevance.</p>
+      {% endif %}
+    </div>
+  </section>
+
+  <h2>{% if language == 'es' %}Plataformas principales{% else %}Main platforms{% endif %}</h2>
+  <div class="ipomoea-links">
+    <a class="ipomoea-link" href="https://www.instagram.com/ipomoea.mx/" target="_blank" rel="noopener">
+      <span class="ipomoea-social" aria-hidden="true"><i class="fab fa-instagram"></i></span>
+      <div><strong>Instagram <span aria-hidden="true">↗</span></strong>
+      <p>{% if language == 'es' %}Publicaciones, reels, historias y reseñas de especies de <em>Ipomoea</em> mexicanas.{% else %}Visual posts, reels, stories and species highlights about Mexican <em>Ipomoea</em>.{% endif %}</p></div>
+    </a>
+  </div>
+  <h2>{% if language == 'es' %}Proyectos de iNaturalist{% else %}iNaturalist projects{% endif %}</h2>
+  <p>{% if language == 'es' %}Los proyectos asociados con <strong>ipomoea.mx</strong> ayudan a documentar, revisar y difundir la diversidad de <em>Ipomoea</em> en México.{% else %}The iNaturalist projects associated with <strong>ipomoea.mx</strong> help document, curate and highlight <em>Ipomoea</em> diversity in Mexico.{% endif %}</p>
+  <div class="ipomoea-links">
+    <a class="ipomoea-link" href="https://www.inaturalist.org/projects/ipomoea-mx-16544629-6df3-4a13-ac91-5f61a4989631" target="_blank" rel="noopener">
+      <img src="{{ '/images/IPOMOEA.MX.png' | relative_url }}" alt="" />
+      <div><strong>IPOMOEA.MX <span aria-hidden="true">↗</span></strong>
+      <p>{% if language == 'es' %}Revisamos los registros de México, verificamos localidades y señalamos identificaciones incorrectas, incluidas observaciones de plantas cultivadas.{% else %}Mexican <em>Ipomoea</em> on iNaturalist. We curate records, verify localities and flag misidentifications, including cultivated observations.{% endif %}</p></div>
+    </a>
+    <a class="ipomoea-link" href="https://www.inaturalist.org/projects/ipomoea-mx-ecological-interactions" target="_blank" rel="noopener">
+      <img src="{{ '/images/ipomoea-interactions-icon.png' | relative_url }}" alt="" />
+      <div><strong>{% if language == 'es' %}IPOMOEA.MX · Interacciones ecológicas{% else %}IPOMOEA.MX · Ecological Interactions{% endif %} <span aria-hidden="true">↗</span></strong>
+      <p>{% if language == 'es' %}Reunimos observaciones de <em>Ipomoea</em> que documentan interacciones con polinizadores, visitantes florales, herbívoros, parásitos y otros organismos asociados.{% else %}Observations documenting the ecological interactions of <em>Ipomoea</em>, including pollinators, floral visitors, herbivores, parasites and other associated organisms.{% endif %}</p></div>
+    </a>
+    <a class="ipomoea-link" href="https://www.inaturalist.org/projects/ipomoea-mx-endemics" target="_blank" rel="noopener">
+      <img src="{{ '/images/ipomoea-endemics-icon.png' | relative_url }}" alt="" />
+      <div><strong>{% if language == 'es' %}IPOMOEA.MX · Endémicas{% else %}IPOMOEA.MX · Endemics{% endif %} <span aria-hidden="true">↗</span></strong>
+      <p>{% if language == 'es' %}Documentamos las <em>Ipomoea</em> endémicas de México, verificamos localidades y destacamos taxones poco conocidos y poblaciones prioritarias para la conservación.{% else %}Mexico’s endemic <em>Ipomoea</em>. We verify localities, track poorly known taxa and highlight priority populations for taxonomy and conservation.{% endif %}</p></div>
+    </a>
+  </div>
+</div>
